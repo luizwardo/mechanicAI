@@ -26,7 +26,7 @@ npm run dev
 
 O Vite escuta na rede. No computador, abra http://localhost:5173. No celular, use o endereço de Network que o terminal mostrar.
 
-`npm run build` gera a pasta `dist` com caminhos relativos. `npm test` cobre status, formulário, senha, missão e leitura dos dados. `npm run lint` confere os tipos com o TypeScript. O estilo do código está no `.prettierrc.json` (sem ponto e vírgula, aspas simples) e as regras do oxlint no `.oxlintrc.json`.
+`npm run build` gera a pasta `dist`, com os arquivos da aplicação servidos sob `/mechanicAI/` no GitHub Pages. `npm test` cobre status, formulário, senha, missão e leitura dos dados. `npm run lint` confere os tipos com o TypeScript. O estilo do código está no `.prettierrc.json` (sem ponto e vírgula, aspas simples) e as regras do oxlint no `.oxlintrc.json`.
 
 ## Demo rápida
 
@@ -49,7 +49,7 @@ O Vite escuta na rede. No computador, abra http://localhost:5173. No celular, us
 | Dados e falha | Validação, estado vazio, erro com alerta, carregamento ao abrir, leitura inválida sem apagar por cima, aviso sem rede. |
 | Gamificação | Três missões ligadas à visita, barra pessoal, medalha só para a pessoa, pausa e retomada. |
 | Qualidade | README, testes em `scripts/rules.test.mjs`, checagem de tipos, oxlint configurado. |
-| Publicação | Actions em `.github/workflows/pages.yml`, `404.html`, QR em `public/qr.svg`. |
+| Publicação | Actions em `.github/workflows/deploy.yml`, `404.html`, QR em `public/qr.svg`. |
 
 ## Evidências com pessoas
 
